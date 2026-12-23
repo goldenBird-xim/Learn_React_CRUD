@@ -24,6 +24,7 @@ export function useStoredProjects() {
   function resetProjects() {
     setProjects(seedProjects);
   }
+  //resetProjects function allows resetting the projects to the initial seed data
 
   return { projects, setProjects, resetProjects };
 }

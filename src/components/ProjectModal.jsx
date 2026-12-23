@@ -7,7 +7,9 @@ const blankProject = {
   status: 'Planning', description: '',
 };
 
-export default function ProjectModal({ project, onClose, onSave }) {
+export default function ProjectModal({ project, onClose, onSave })
+//function to get project, onClose, and onSave as props 
+{
   const [form, setForm] = useState(project ? { ...project } : blankProject);
   const [error, setError] = useState('');
 
